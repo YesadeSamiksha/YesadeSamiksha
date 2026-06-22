@@ -28,7 +28,7 @@
 - 🎤 Student Trainer for a 2-Day Agentic AI Workshop during CSI Tech Week 2026
 - ☁️ Participated in Google Cloud Gen AI Exchange Hackathon
 - 🏅 Participant in Smart India Hackathon (SIH)
-- 🚀 Attended Mumbai Tech Week 2026, HackVerse 2.0, ByteCamp, and AMD Slingshot Campus Days
+- 🚀 Attended Mumbai Tech Week 2026, HackVerse 2.0, ByteCamp
 - 🤖 Built AI-powered Medical Diagnosis & Training Tool
 - 🌾 Developed Crop Recommendation and Soil Analysis Models
 - 🐍 Created a Hand Tracking Snake Game using MediaPipe and OpenCV
@@ -161,7 +161,7 @@
 
 ## ⚡ Fun Facts
 
-🏏 Cricket Fan
+🏏 Sports Person
 
 🤖 AI Enthusiast
 
