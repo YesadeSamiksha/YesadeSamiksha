@@ -29,17 +29,6 @@
   <img src="https://komarev.com/ghpvc/?username=YesadeSamiksha&style=for-the-badge&color=0ea5e9" alt="Profile Views" />
 </div>
 
-<br />
-
-<!-- Quick Navigation -->
-<p align="center">
-  <a href="#-about-me">About</a> •
-  <a href="#-featured-projects">Projects</a> •
-  <a href="#-hackathons--achievements">Hackathons</a> •
-  <a href="#-technical-skills">Tech Stack</a> •
-  <a href="#-lets-connect">Connect</a>
-</p>
-
 ---
 
 ## 👩‍💻 About Me
