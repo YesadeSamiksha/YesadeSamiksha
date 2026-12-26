@@ -292,10 +292,6 @@ An AI/ML project focused on identifying manipulated media using deep learning an
   <img src="https://streak-stats.demolab.com?user=YesadeSamiksha&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YesadeSamiksha&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Activity Graph" />
-</p>
-
 ---
 
 ## 🤝 Let's Connect!
