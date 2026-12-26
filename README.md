@@ -37,7 +37,6 @@
   <a href="#-featured-projects">Projects</a> •
   <a href="#-hackathons--achievements">Hackathons</a> •
   <a href="#-technical-skills">Tech Stack</a> •
-  <a href="#-github-statistics">Stats</a> •
   <a href="#-lets-connect">Connect</a>
 </p>
 
@@ -278,19 +277,6 @@ An AI/ML project focused on identifying manipulated media using deep learning an
 - AI-Powered Workflow Automation & Scalable System Design
 
 </details>
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img height="180" src="https://github-stats-extended.vercel.app/api?username=YesadeSamiksha&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=YesadeSamiksha&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=YesadeSamiksha&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
 
 ---
 
