@@ -17,7 +17,7 @@
   <a href="https://github.com/YesadeSamiksha">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="https://www.linkedin.com/in/samiksha-yesade">
+  <a href="https://www.linkedin.com/in/samiksha-yesade-933976289">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://samikshayesade-portfolio.vercel.app/">
@@ -283,20 +283,18 @@ An AI/ML project focused on identifying manipulated media using deep learning an
 
 ## 📊 GitHub Statistics
 
-<div align="center">
-  <table>
-    <tr>
-      <td>
-        <img src="https://github-readme-stats.vercel.app/api?username=YesadeSamiksha&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-      </td>
-      <td>
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YesadeSamiksha&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-      </td>
-    </tr>
-  </table>
-  <br />
+<p align="center">
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=YesadeSamiksha&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=YesadeSamiksha&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
+
+<p align="center">
   <img src="https://streak-stats.demolab.com?user=YesadeSamiksha&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YesadeSamiksha&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Activity Graph" />
+</p>
 
 ---
 
@@ -305,10 +303,10 @@ An AI/ML project focused on identifying manipulated media using deep learning an
 <div align="center">
   <p>I'm always open to collaborating on interesting projects, exploring new technologies, and connecting with people who love building products.</p>
 
-  <a href="mailto:your-email@example.com">
+  <a href="mailto:samikshaa.y19@gmail.com">
     <img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://www.linkedin.com/in/samiksha-yesade">
+  <a href="https://www.linkedin.com/in/samiksha-yesade-933976289">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://samikshayesade-portfolio.vercel.app/">
