@@ -109,13 +109,13 @@ samiksha = {
     <td>7</td>
     <td><b>AccessAI</b> 🏆</td>
     <td>Accessibility & Voice AI</td>
-    <td>3rd Prize – WebDev Battle</td>
+    <td><a href="https://github.com/YesadeSamiksha/CSI">Repo</a> • 3rd Prize – WebDev Battle</td>
   </tr>
   <tr>
     <td>8</td>
     <td><b>Deepfake Detection</b></td>
     <td>Computer Vision & Media Forensics</td>
-    <td>AI/ML Research Project</td>
+    <td><a href="https://github.com/Hackverse-Cybersecurity/hackverse-cybersecurity-wc01_bytedevs">Repo</a></td>
   </tr>
 </table>
 
@@ -220,6 +220,7 @@ An accessibility-focused web application developed for WebDev Battle.
   - Colour vision adaptation for Protanopia, Deuteranopia, and Tritanopia
   - Voice navigation & AI-powered assistant
   - Inclusive user experience
+- **Links:** [GitHub Repository](https://github.com/YesadeSamiksha/CSI)
 
 </details>
 
@@ -230,6 +231,7 @@ An accessibility-focused web application developed for WebDev Battle.
 An AI/ML project focused on identifying manipulated media using deep learning and image analysis.
 
 - **Tech Stack:** `Python` `Machine Learning` `Deep Learning` `Computer Vision`
+- **Links:** [GitHub Repository](https://github.com/Hackverse-Cybersecurity/hackverse-cybersecurity-wc01_bytedevs)
 
 </details>
 
