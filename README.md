@@ -1,6 +1,6 @@
 <!-- Header Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:3b82f6&height=170&section=header&text=Samiksha%20Yesade&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Data%20Science%20Engineer%20%7C%20AI%2FML%20%26%20Agentic%20AI%20Developer&descAlignY=62&descSize=16" width="100%" alt="Samiksha Yesade Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:3b82f6&height=170&section=header&text=Samiksha%20Yesade&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20and%20Data%20Science%20Engineer%20%7C%20AI%2FML%20%2B%20Agentic%20AI%20Developer&descAlignY=62&descSize=16" width="100%" alt="Samiksha Yesade Header" />
 </div>
 
 <!-- Animated Typing Subtitle -->
